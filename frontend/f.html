@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VECTOR | POLARIS Evaluation</title>
+
+    <link rel="stylesheet" href="f.css">
+</head>
+<body>
+
+<div class="container">
+
+<header>
+    <img src="/vec-removebg-preview.png" style="height: auto; width: 750px;" alt="VECTOR" class="logo">
+    <p>Powered by POLARIS • AI Academic Evaluation</p>
+</header>
+
+    <div class="card">
+
+        <h2>Student Evaluation</h2>
+
+        <label>Course Code</label>
+        <input type="text" id="course_code" placeholder="CS601">
+
+        <label>Question</label>
+        <textarea id="question" rows="5"
+        placeholder="Enter question here..."></textarea>
+
+        <label>Student Answer</label>
+        <textarea id="answer" rows="8"
+        placeholder="Paste student answer..."></textarea>
+
+        <label>Rubric</label>
+        <textarea id="rubric" rows="4"
+        placeholder="Correctness:40%, Completeness:30%, Understanding:20%, Examples:10%"></textarea>
+
+        <label>Syllabus</label>
+        <textarea id="syllabus" rows="6"
+        placeholder="Paste syllabus"></textarea>
+
+        <label>Teaching Module Notes</label>
+        <textarea id="teaching_modules" rows="8"
+        placeholder="Paste teacher notes"></textarea>
+
+        <label>Policy Document</label>
+        <textarea id="policy_document" rows="6"
+        placeholder="Assessment policies"></textarea>
+
+        <label>Model Answer</label>
+        <textarea id="model_answer" rows="6"
+        placeholder="Reference answer"></textarea>
+
+        <label>Course Outcomes (One per line)</label>
+        <textarea id="course_outcomes" rows="5"
+        placeholder="CO1...
+CO2...
+CO3..."></textarea>
+
+        <label>Program Outcomes (One per line)</label>
+        <textarea id="program_outcomes" rows="5"
+        placeholder="PO1...
+PO2...
+PO3..."></textarea>
+
+        <button id="evaluateBtn">
+            Evaluate with VECTOR
+        </button>
+
+    </div>
+
+</div>
+
+<script src="f.js"></script>
+
+</body>
+</html>
